@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>La tua iscrizione – Kaikan di Livorno</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="pagina">
+    <p class="campagna">Nessuno indietro: insieme accendiamo il futuro</p>
+
+    <section class="stato" aria-live="polite">
+      <div class="lanterna" id="lanterna" data-stato="spenta" aria-hidden="true">
+        <svg viewBox="0 0 72 88" width="72" height="88">
+          <path class="manico" d="M26 15 Q36 1 46 15" />
+          <rect class="ferro" x="20" y="14" width="32" height="8" rx="3" />
+          <rect class="vetro" x="22.5" y="22" width="27" height="46" rx="6" />
+          <path class="fiamma" d="M36 33 C43 41 45 48 41 54 C39 58 33 58 31 54 C27 48 29 41 36 33 Z" />
+          <rect class="ferro" x="18" y="68" width="36" height="8" rx="3" />
+        </svg>
+      </div>
+      <div>
+        <p class="saluto" id="saluto"></p>
+        <h1 id="titolo">Un momento, carichiamo la tua iscrizione…</h1>
+      </div>
+    </section>
+
+    <p class="avviso" id="avviso" role="status" hidden></p>
+
+    <dl class="evento" id="evento" hidden>
+      <div><dt>Quando</dt><dd id="quando"></dd></div>
+      <div><dt>Dove</dt><dd id="dove"></dd></div>
+    </dl>
+
+    <div class="azioni" id="azioni"></div>
+
+    <p class="piede">Per informazioni rispondi all'email che hai ricevuto.</p>
+    <noscript><p class="avviso errore">Per gestire la tua iscrizione attiva JavaScript nel browser.</p></noscript>
+  </main>
+  <script src="config.js"></script>
+  <script src="logic.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
